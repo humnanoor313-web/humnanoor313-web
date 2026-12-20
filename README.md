@@ -1,16 +1,16 @@
-## Hi there 👋
+![Humna Noor Baloch — Data Analytics & Dashboard Designer](data-analytics-banner.png)
 
-<!--
-**humnanoor313-web/humnanoor313-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Humna Noor Baloch
 
-Here are some ideas to get you started:
+**Excel & Google Sheets Specialist | Data Analytics & Dashboard Designer**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I turn messy data into clear, decision-ready dashboards and automated reports.
+
+- **Dashboards:** Microsoft Excel, Google Sheets, Power BI (DAX, KPI cards, slicers)
+- **Automation:** Advanced Excel formulas, VBA macros, Power Query, Google Apps Script
+- **Data work:** Data cleaning, validation, and reporting automation
+- **Background:** BS Economics & Mathematics (IBA), B.Ed., Google Data Analytics Professional Certificate
+- **Proof:** Payroll for 300+ employees at 100% accuracy; records for 1,000+ employees managed
+
+**Portfolio:** https://humnanoor313-web.github.io/
+**LinkedIn:** https://www.linkedin.com/in/humna-noor-baloch/
