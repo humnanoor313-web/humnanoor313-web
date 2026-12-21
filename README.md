@@ -10,6 +10,7 @@ I turn messy data into clear, decision-ready dashboards, automated reports, and 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/humna-noor-baloch/)
 [![Fiverr](https://img.shields.io/badge/Fiverr-Hire_Me-1dbf73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/humna_noor_)
 [![Upwork](https://img.shields.io/badge/Upwork-Hire_Me-14a800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01252fbb0661c0f7c7)
+[![Freelancer](https://img.shields.io/badge/Freelancer-Hire_Me-29b2fe?style=for-the-badge&logo=freelancer&logoColor=white)](https://www.freelancer.com/u/HumnaNoorBaloch)
 [![Email](https://img.shields.io/badge/Email-Message_Me-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:humnanoor1801069@gmail.com)
 
 ---
