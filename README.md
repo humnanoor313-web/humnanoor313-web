@@ -20,6 +20,7 @@ I turn messy data into clear, decision-ready dashboards, automated reports, and 
 | **[MediCore Healthcare Operations Analytics](https://github.com/humnanoor313-web/medicore-healthcare-powerbi-dashboard)** | Two-page Power BI report: operations, revenue, doctor utilization, patient satisfaction and wait time, with custom DAX measures and interactive slicers | Power BI · DAX · KPI Reporting |
 | **[NorthStar Retail Predictive Analytics & Forecasting](https://github.com/humnanoor313-web/northstar-retail-forecasting)** | 2019–2024 retail analysis with PivotTables, ETS forecasting for 2025, and an executive dashboard (£170.14M revenue, £186.29M forecast) | Excel · Forecasting · PivotTables |
 | **[Master Contact Database Cleaning & Organization](https://github.com/humnanoor313-web/master-contact-database-cleaning)** | Gmail and Apple contacts consolidated into a structured Excel master list — duplicates removed, names refined, fields organized | Excel · Data Cleaning · Deduplication |
+| **[Spreadsheet Trackers & Templates Showcase](https://github.com/humnanoor313-web/spreadsheet-trackers-showcase)** | Budget, debt payoff, bookkeeping, inventory, habit and business trackers I design (preview gallery) | Excel · Google Sheets · Templates |
 | **[My Portfolio Website](https://humnanoor313-web.github.io/)** | Full portfolio with project case studies, services, and downloadable resume | HTML · CSS · GitHub Pages |
 
 👉 **See all my work:** [humnanoor313-web.github.io](https://humnanoor313-web.github.io/#work)
