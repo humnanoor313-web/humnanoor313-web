@@ -4,7 +4,7 @@
 
 **Excel & Google Sheets Specialist | Data Analytics & Dashboard Designer**
 
-I turn messy data into clear, decision-ready dashboards, automated reports, and spreadsheets your team can actually use.
+I turn messy data into clear, decision-ready dashboards, automated reports, and spreadsheets your team can actually use. I also build **KNIME workflow automation — a rare skill very few freelancers offer** — plus Power BI dashboards and data visualization.
 
 [![Portfolio](https://img.shields.io/badge/🌐_My_Portfolio-Visit-0ea47a?style=for-the-badge)](https://humnanoor313-web.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/humna-noor-baloch/)
@@ -21,6 +21,7 @@ I turn messy data into clear, decision-ready dashboards, automated reports, and 
 | **[NorthStar Retail Predictive Analytics & Forecasting](https://github.com/humnanoor313-web/northstar-retail-forecasting)** | 2019–2024 retail analysis with PivotTables, ETS forecasting for 2025, and an executive dashboard (£170.14M revenue, £186.29M forecast) | Excel · Forecasting · PivotTables |
 | **[Master Contact Database Cleaning & Organization](https://github.com/humnanoor313-web/master-contact-database-cleaning)** | Gmail and Apple contacts consolidated into a structured Excel master list — duplicates removed, names refined, fields organized | Excel · Data Cleaning · Deduplication |
 | **[Spreadsheet Trackers & Templates Showcase](https://github.com/humnanoor313-web/spreadsheet-trackers-showcase)** | Budget, debt payoff, bookkeeping, inventory, habit and business trackers I design (preview gallery) | Excel · Google Sheets · Templates |
+| **[KNIME FIFO Inventory Allocation Workflow](https://github.com/humnanoor313-web/knime-fifo-inventory-workflow)** | KNIME workflow automating FIFO inventory allocation and data processing, replacing manual spreadsheet work | KNIME · Automation · Inventory |
 | **[My Portfolio Website](https://humnanoor313-web.github.io/)** | Full portfolio with project case studies, services, and downloadable resume | HTML · CSS · GitHub Pages |
 
 👉 **See all my work:** [humnanoor313-web.github.io](https://humnanoor313-web.github.io/#work)
@@ -34,6 +35,8 @@ I turn messy data into clear, decision-ready dashboards, automated reports, and 
 - ⚙️ **Automation** — advanced Excel formulas, VBA macros, Power Query, and Google Apps Script
 - 💰 **Budget & Bookkeeping** — budget planners, trackers, and bookkeeping spreadsheets
 - 📈 **Reporting** — KPI reports that refresh as your data grows
+- 🔁 **KNIME Automation** — KNIME workflows for repeat data processing (rare skill)
+- 🎨 **Data Visualization & Financial Reporting** — Power BI, charts, financial analysis
 
 ## 💡 Skills
 
