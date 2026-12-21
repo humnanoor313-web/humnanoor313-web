@@ -13,6 +13,7 @@ I turn messy data into clear, decision-ready dashboards, automated reports, and 
 [![Freelancer](https://img.shields.io/badge/Freelancer-Hire_Me-29b2fe?style=for-the-badge&logo=freelancer&logoColor=white)](https://www.freelancer.com/u/HumnaNoorBaloch)
 [![Hubstaff](https://img.shields.io/badge/Hubstaff-Hire_Me-2f80ed?style=for-the-badge)](https://hubstafftalent.net/profiles/humna-noor-baloch)
 [![Rozee](https://img.shields.io/badge/Rozee.pk-Hire_Me-00a651?style=for-the-badge)](https://www.rozee.pk/profile)
+[![Indeed](https://img.shields.io/badge/Indeed-Hire_Me-2557a7?style=for-the-badge)](https://profile.indeed.com/)
 [![Email](https://img.shields.io/badge/Email-Message_Me-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:humnanoor1801069@gmail.com)
 
 ---
