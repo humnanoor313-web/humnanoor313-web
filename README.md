@@ -1,16 +1,73 @@
 ![Humna Noor Baloch — Data Analytics & Dashboard Designer](data-analytics-banner.png)
 
-# Hi, I'm Humna Noor Baloch
+# Hi, I'm Humna Noor Baloch 👋
 
 **Excel & Google Sheets Specialist | Data Analytics & Dashboard Designer**
 
-I turn messy data into clear, decision-ready dashboards and automated reports.
+I turn messy data into clear, decision-ready dashboards, automated reports, and spreadsheets your team can actually use.
 
-- **Dashboards:** Microsoft Excel, Google Sheets, Power BI (DAX, KPI cards, slicers)
-- **Automation:** Advanced Excel formulas, VBA macros, Power Query, Google Apps Script
-- **Data work:** Data cleaning, validation, and reporting automation
-- **Background:** BS Economics & Mathematics (IBA), B.Ed., Google Data Analytics Professional Certificate
-- **Proof:** Payroll for 300+ employees at 100% accuracy; records for 1,000+ employees managed
+[![Portfolio](https://img.shields.io/badge/🌐_My_Portfolio-Visit-0ea47a?style=for-the-badge)](https://humnanoor313-web.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/humna-noor-baloch/)
+[![Fiverr](https://img.shields.io/badge/Fiverr-Hire_Me-1dbf73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/humna_noor_)
+[![Email](https://img.shields.io/badge/Email-Message_Me-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:humnanoor1801069@gmail.com)
 
-**Portfolio:** https://humnanoor313-web.github.io/
-**LinkedIn:** https://www.linkedin.com/in/humna-noor-baloch/
+---
+
+## 🚀 Featured Projects
+
+| Project | What I built | Tools |
+|---|---|---|
+| **[MediCore Healthcare Operations Analytics](https://github.com/humnanoor313-web/medicore-healthcare-powerbi-dashboard)** | Two-page Power BI report: operations, revenue, doctor utilization, patient satisfaction and wait time, with custom DAX measures and interactive slicers | Power BI · DAX · KPI Reporting |
+| **[NorthStar Retail Predictive Analytics & Forecasting](https://github.com/humnanoor313-web/northstar-retail-forecasting)** | 2019–2024 retail analysis with PivotTables, ETS forecasting for 2025, and an executive dashboard (£170.14M revenue, £186.29M forecast) | Excel · Forecasting · PivotTables |
+| **[Master Contact Database Cleaning & Organization](https://github.com/humnanoor313-web/master-contact-database-cleaning)** | Gmail and Apple contacts consolidated into a structured Excel master list — duplicates removed, names refined, fields organized | Excel · Data Cleaning · Deduplication |
+| **[My Portfolio Website](https://humnanoor313-web.github.io/)** | Full portfolio with project case studies, services, and downloadable resume | HTML · CSS · GitHub Pages |
+
+👉 **See all my work:** [humnanoor313-web.github.io](https://humnanoor313-web.github.io/#work)
+
+---
+
+## 🛠️ What I Can Build For You
+
+- 📊 **Dashboards** — Excel, Google Sheets, and Power BI dashboards (sales, finance, HR, inventory, operations)
+- 🧹 **Data Cleaning** — duplicates, errors, and inconsistent records fixed and validated
+- ⚙️ **Automation** — advanced Excel formulas, VBA macros, Power Query, and Google Apps Script
+- 💰 **Budget & Bookkeeping** — budget planners, trackers, and bookkeeping spreadsheets
+- 📈 **Reporting** — KPI reports that refresh as your data grows
+
+## 💡 Skills
+
+![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
+![Google Sheets](https://img.shields.io/badge/Google_Sheets-34a853?style=flat&logo=googlesheets&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-f2c811?style=flat&logo=powerbi&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776ab?style=flat&logo=python&logoColor=white)
+![Google Apps Script](https://img.shields.io/badge/Apps_Script-4285f4?style=flat&logo=google&logoColor=white)
+![VBA](https://img.shields.io/badge/VBA_Macros-217346?style=flat)
+![Power Query](https://img.shields.io/badge/Power_Query-f2c811?style=flat)
+![KNIME](https://img.shields.io/badge/KNIME-fdd835?style=flat)
+![STATA](https://img.shields.io/badge/STATA-1a5276?style=flat)
+![SPSS](https://img.shields.io/badge/SPSS-054ada?style=flat)
+
+**Proficiency:** Data Analytics · Advanced Microsoft Excel (VBA macros, Power Query) · Google Sheets (Apps Script automation) · Power BI · Python
+
+---
+
+## 🎓 Background
+
+- **BS Economics & Mathematics** — IBA (Institute of Business Administration)
+- **B.Ed.** — clear documentation and training-friendly design
+- **Google Data Analytics Professional Certificate**
+- **Finance Manager, IZAK 10** — payroll for **300+ employees at 100% accuracy**, records for **1,000+ employees** managed
+- Experience with **TCF** and **WWF-Pakistan**
+
+---
+
+## 🤝 Let's Work Together
+
+Need a dashboard, a cleaned-up dataset, or a spreadsheet that finally works the way you want?
+
+🌐 **Portfolio:** [humnanoor313-web.github.io](https://humnanoor313-web.github.io/)
+💼 **LinkedIn:** [linkedin.com/in/humna-noor-baloch](https://www.linkedin.com/in/humna-noor-baloch/)
+🟢 **Fiverr:** [fiverr.com/humna_noor_](https://www.fiverr.com/humna_noor_)
+📧 **Email:** [humnanoor1801069@gmail.com](mailto:humnanoor1801069@gmail.com)
+
+Message me with your data or idea — I'll suggest the simplest solution first.
