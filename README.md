@@ -18,6 +18,7 @@ I turn messy data into clear, decision-ready dashboards, automated reports, and 
 [![PeoplePerHour](https://img.shields.io/badge/PeoplePerHour-Hire_Me-ff7300?style=for-the-badge)](https://www.peopleperhour.com/freelancer/humna_noor-baloch-data-analyst-excel-power-bi-knime-zzxmxzyw)
 [![Contra](https://img.shields.io/badge/Contra-Hire_Me-000000?style=for-the-badge)](https://contra.com/humna_noor_baloch)
 [![Himalayas](https://img.shields.io/badge/Himalayas-Remote_Jobs-6c5ce7?style=for-the-badge)](https://himalayas.app/@humnanoor)
+
 [![Email](https://img.shields.io/badge/Email-Message_Me-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:humnanoor1801069@gmail.com)
 
 ---
@@ -84,3 +85,8 @@ Need a dashboard, a cleaned-up dataset, or a spreadsheet that finally works the 
 📧 **Email:** [humnanoor1801069@gmail.com](mailto:humnanoor1801069@gmail.com)
 
 Message me with your data or idea — I'll suggest the simplest solution first.
+[![Guru](https://img.shields.io/badge/Guru-Hire_Me-00a19a?style=for-the-badge)](https://www.guru.com/freelancers/humna-noor-baloch)
+
+
+**Guru:** [guru.com/freelancers/humna-noor-baloch](https://www.guru.com/freelancers/humna-noor-baloch) · **LinkedIn:** [linkedin.com/in/humna-noor-baloch](https://www.linkedin.com/in/humna-noor-baloch/) · **Contact:** [humnanoor1801069@gmail.com](mailto:humnanoor1801069@gmail.com)
+
