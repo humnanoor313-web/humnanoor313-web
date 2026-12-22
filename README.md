@@ -15,6 +15,7 @@ I turn messy data into clear, decision-ready dashboards, automated reports, and 
 [![Rozee](https://img.shields.io/badge/Rozee.pk-Hire_Me-00a651?style=for-the-badge)](https://www.rozee.pk/profile)
 [![Indeed](https://img.shields.io/badge/Indeed-Hire_Me-2557a7?style=for-the-badge)](https://profile.indeed.com/)
 [![Wellfound](https://img.shields.io/badge/Wellfound-Hire_Me-000000?style=for-the-badge)](https://wellfound.com/u/humna-noor)
+[![PeoplePerHour](https://img.shields.io/badge/PeoplePerHour-Hire_Me-ff7300?style=for-the-badge)](https://www.peopleperhour.com/freelancer/humna_noor-baloch-data-analyst-excel-power-bi-knime-zzxmxzyw)
 [![Email](https://img.shields.io/badge/Email-Message_Me-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:humnanoor1801069@gmail.com)
 
 ---
