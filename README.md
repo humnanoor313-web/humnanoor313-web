@@ -90,3 +90,8 @@ Message me with your data or idea — I'll suggest the simplest solution first.
 
 **Guru:** [guru.com/freelancers/humna-noor-baloch](https://www.guru.com/freelancers/humna-noor-baloch) · **LinkedIn:** [linkedin.com/in/humna-noor-baloch](https://www.linkedin.com/in/humna-noor-baloch/) · **Contact:** [humnanoor1801069@gmail.com](mailto:humnanoor1801069@gmail.com)
 
+
+[![Behance](https://img.shields.io/badge/Behance-View_Profile-1769ff?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/humnanoorbaloch)
+
+**Behance:** [behance.net/humnanoorbaloch](https://www.behance.net/humnanoorbaloch) · **Guru:** [guru.com/freelancers/humna-noor-baloch](https://www.guru.com/freelancers/humna-noor-baloch) · **LinkedIn:** [linkedin.com/in/humna-noor-baloch](https://www.linkedin.com/in/humna-noor-baloch/) · **Contact:** [humnanoor1801069@gmail.com](mailto:humnanoor1801069@gmail.com)
+
