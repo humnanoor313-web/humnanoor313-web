@@ -84,3 +84,4 @@ Need a dashboard, a cleaned-up dataset, or a spreadsheet that finally works the 
 📧 **Email:** [humnanoor1801069@gmail.com](mailto:humnanoor1801069@gmail.com)
 
 Message me with your data or idea — I'll suggest the simplest solution first.
+[![Behance](https://img.shields.io/badge/Behance-View_Portfolio-1769ff?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/humnanoorbaloch)
