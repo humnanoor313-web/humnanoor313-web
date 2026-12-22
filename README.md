@@ -95,3 +95,8 @@ Message me with your data or idea — I'll suggest the simplest solution first.
 
 **Behance:** [behance.net/humnanoorbaloch](https://www.behance.net/humnanoorbaloch) · **Guru:** [guru.com/freelancers/humna-noor-baloch](https://www.guru.com/freelancers/humna-noor-baloch) · **LinkedIn:** [linkedin.com/in/humna-noor-baloch](https://www.linkedin.com/in/humna-noor-baloch/) · **Contact:** [humnanoor1801069@gmail.com](mailto:humnanoor1801069@gmail.com)
 
+
+
+[![Truelancer](https://img.shields.io/badge/Truelancer-Hire_Me-ff6b35?style=for-the-badge)](https://www.truelancer.com/freelancer/humnabaloch)
+
+**Truelancer:** [truelancer.com/freelancer/humnabaloch](https://www.truelancer.com/freelancer/humnabaloch)
