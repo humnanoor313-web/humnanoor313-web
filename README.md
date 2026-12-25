@@ -12,14 +12,14 @@ I turn messy data into clear, decision-ready dashboards, automated reports, and 
 [![Upwork](https://img.shields.io/badge/Upwork-Hire_Me-14a800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01252fbb0661c0f7c7)
 [![Freelancer](https://img.shields.io/badge/Freelancer-Hire_Me-29b2fe?style=for-the-badge&logo=freelancer&logoColor=white)](https://www.freelancer.com/u/HumnaNoorBaloch)
 [![Hubstaff](https://img.shields.io/badge/Hubstaff-Hire_Me-2f80ed?style=for-the-badge)](https://hubstafftalent.net/profiles/humna-noor-baloch)
-[![Rozee](https://img.shields.io/badge/Rozee.pk-Hire_Me-00a651?style=for-the-badge)](https://www.rozee.pk/profile)
-[![Indeed](https://img.shields.io/badge/Indeed-Hire_Me-2557a7?style=for-the-badge)](https://profile.indeed.com/)
+![Rozee.pk](https://img.shields.io/badge/Rozee.pk-Profile-00a651?style=for-the-badge)
+![Indeed](https://img.shields.io/badge/Indeed-Profile-2557a7?style=for-the-badge)
 [![Wellfound](https://img.shields.io/badge/Wellfound-Hire_Me-000000?style=for-the-badge)](https://wellfound.com/u/humna-noor)
-[![PeoplePerHour](https://img.shields.io/badge/PeoplePerHour-Hire_Me-ff7300?style=for-the-badge)](https://www.peopleperhour.com/freelancer/humna_noor-baloch-data-analyst-excel-power-bi-knime-zzxmxzyw)
+[![PeoplePerHour](https://img.shields.io/badge/PeoplePerHour-Hire_Me-ff7300?style=for-the-badge)](https://www.peopleperhour.com/freelancer/humna-noor-baloch-zzjnjqa)
 [![Contra](https://img.shields.io/badge/Contra-Hire_Me-000000?style=for-the-badge)](https://contra.com/humna_noor_baloch)
 [![Himalayas](https://img.shields.io/badge/Himalayas-Remote_Jobs-6c5ce7?style=for-the-badge)](https://himalayas.app/@humnanoor)
 
-[![Email](https://img.shields.io/badge/Email-Message_Me-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:humnanoor1801069@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Message_Me-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:humnanoor1801069@gmail.com) [![Facebook](https://img.shields.io/badge/Facebook-InsightsByHumna-1877f2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/InsightsByHumna/) [![Pinterest](https://img.shields.io/badge/Pinterest-insightsbyhumna-bd081c?style=for-the-badge&logo=pinterest&logoColor=white)](https://www.pinterest.com/insightsbyhumna/) [![Kaggle](https://img.shields.io/badge/Kaggle-humnanoor-20beff?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/humnanoor) [![Behance](https://img.shields.io/badge/Behance-humnanoorbaloch-1769ff?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/humnanoorbaloch) [![Guru](https://img.shields.io/badge/Guru-Hire_Me-00b386?style=for-the-badge)](https://www.guru.com/freelancers/humna-noor-baloch) [![Truelancer](https://img.shields.io/badge/Truelancer-Hire_Me-ff7300?style=for-the-badge)](https://www.truelancer.com/freelancer/humnabaloch) [![Arc](https://img.shields.io/badge/Arc-Hire_Me-0a66c2?style=for-the-badge)](https://arc.dev/@humnanoor) [![RemoteOK](https://img.shields.io/badge/RemoteOK-Hire_Me-000000?style=for-the-badge)](https://remoteok.com/@humnanoorbaloch) [![Dynamite Jobs](https://img.shields.io/badge/Dynamite_Jobs-Hire_Me-ff4d4d?style=for-the-badge)](https://dynamitejobs.com/profile/Hn2MeW0xftSefckqlYSBfBmWXy32/humnanoorbaloch) [![PowerToFly](https://img.shields.io/badge/PowerToFly-Hire_Me-6c5ce7?style=for-the-badge)](https://powertofly.com/talents/humnan-5d0dc9470846)
 
 ---
 
@@ -88,15 +88,31 @@ Message me with your data or idea — I'll suggest the simplest solution first.
 [![Guru](https://img.shields.io/badge/Guru-Hire_Me-00a19a?style=for-the-badge)](https://www.guru.com/freelancers/humna-noor-baloch)
 
 
-**Guru:** [guru.com/freelancers/humna-noor-baloch](https://www.guru.com/freelancers/humna-noor-baloch) · **LinkedIn:** [linkedin.com/in/humna-noor-baloch](https://www.linkedin.com/in/humna-noor-baloch/) · **Contact:** [humnanoor1801069@gmail.com](mailto:humnanoor1801069@gmail.com)
+**Guru:** [guru.com/freelancers/humna-noor-baloch](https://www.guru.com/freelancers/humna-noor-baloch)
 
 
 [![Behance](https://img.shields.io/badge/Behance-View_Profile-1769ff?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/humnanoorbaloch)
 
-**Behance:** [behance.net/humnanoorbaloch](https://www.behance.net/humnanoorbaloch) · **Guru:** [guru.com/freelancers/humna-noor-baloch](https://www.guru.com/freelancers/humna-noor-baloch) · **LinkedIn:** [linkedin.com/in/humna-noor-baloch](https://www.linkedin.com/in/humna-noor-baloch/) · **Contact:** [humnanoor1801069@gmail.com](mailto:humnanoor1801069@gmail.com)
+**Behance:** [behance.net/humnanoorbaloch](https://www.behance.net/humnanoorbaloch)
 
 
 
 [![Truelancer](https://img.shields.io/badge/Truelancer-Hire_Me-ff6b35?style=for-the-badge)](https://www.truelancer.com/freelancer/humnabaloch)
 
 **Truelancer:** [truelancer.com/freelancer/humnabaloch](https://www.truelancer.com/freelancer/humnabaloch)
+
+**Also find me on:**
+
+- **Facebook:** [facebook.com/InsightsByHumna](https://www.facebook.com/InsightsByHumna/)
+- **Pinterest:** [pinterest.com/insightsbyhumna](https://www.pinterest.com/insightsbyhumna/)
+- **Kaggle:** [kaggle.com/humnanoor](https://www.kaggle.com/humnanoor)
+- **Behance:** [behance.net/humnanoorbaloch](https://www.behance.net/humnanoorbaloch)
+- **Guru:** [guru.com/freelancers/humna-noor-baloch](https://www.guru.com/freelancers/humna-noor-baloch)
+- **Truelancer:** [truelancer.com/freelancer/humnabaloch](https://www.truelancer.com/freelancer/humnabaloch)
+- **PeoplePerHour:** [peopleperhour.com/freelancer/humna-noor-baloch-zzjnjqa](https://www.peopleperhour.com/freelancer/humna-noor-baloch-zzjnjqa)
+- **Arc:** [arc.dev/@humnanoor](https://arc.dev/@humnanoor)
+- **RemoteOK:** [remoteok.com/@humnanoorbaloch](https://remoteok.com/@humnanoorbaloch)
+- **Dynamite Jobs:** [dynamitejobs.com/profile/humnanoorbaloch](https://dynamitejobs.com/profile/Hn2MeW0xftSefckqlYSBfBmWXy32/humnanoorbaloch)
+- **PowerToFly:** [powertofly.com/talents/humnan-5d0dc9470846](https://powertofly.com/talents/humnan-5d0dc9470846)
+- **Rozee.pk**
+- **Indeed**
